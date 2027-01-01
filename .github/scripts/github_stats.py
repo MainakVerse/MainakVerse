@@ -1,4 +1,4 @@
-"""Refresh the GitHub stat counts between the <!--name--> markers in README.md."""
+"""Refresh the GitHub stat counts in the README.md count badges."""
 import json, os, pathlib, re, urllib.request
 
 USER = os.environ.get("GH_USER", "MainakVerse")
@@ -28,9 +28,10 @@ def main():
     }
     text = README.read_text(encoding="utf-8")
     for name, value in stats.items():
-        text, found = re.subn(rf"(<!--{name}-->).*?(<!--/{name}-->)", rf"\g<1>{value}\g<2>", text)
+        pattern = rf'(img\.shields\.io/badge/)\d+(-[0-9a-f]{{6}}\?[^"]*" alt="{name} count")'
+        text, found = re.subn(pattern, rf"\g<1>{value}\g<2>", text)
         if not found:
-            raise SystemExit(f"marker for {name} missing in README.md")
+            raise SystemExit(f"badge for {name} missing in README.md")
     README.write_text(text, encoding="utf-8", newline="\n")
     print(stats)
 
