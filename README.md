@@ -4,8 +4,8 @@
 
 <table>
   <tr>
-    <th align="left">PROFILE SUMMARY</th>
-    <th align="left">CONNECT&nbsp;WITH&nbsp;ME</th>
+    <th align="left"><img src="https://img.icons8.com/color/48/user-male-circle.png" alt="" width="18" align="top">&nbsp;PROFILE SUMMARY</th>
+    <th align="left" width="190"><img src="https://img.icons8.com/color/48/handshake.png" alt="" width="18" align="top">&nbsp;CONNECT&nbsp;WITH&nbsp;ME</th>
   </tr>
   <tr>
     <td valign="top">
@@ -22,7 +22,7 @@
 
 <table>
   <tr>
-    <th align="left" colspan="8">GITHUB STATS</th>
+    <th align="left" colspan="8"><img src="https://img.icons8.com/color/48/combo-chart.png" alt="" width="18" align="top">&nbsp;GITHUB STATS</th>
   </tr>
   <tr>
     <td align="center" width="106"><b>Commits</b></td>
@@ -41,7 +41,7 @@
 <img src="assets/guy-expertise.jpg" alt="Mainak at his desk" width="317" align="right">
 <table align="left">
   <tr>
-    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/layers.png" alt="" width="18" align="top">&nbsp;CORE EXPERTISE</th>
+    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/goal.png" alt="" width="18" align="top">&nbsp;CORE EXPERTISE</th>
   </tr>
   <tr>
     <td width="195" height="72"><img src="https://img.icons8.com/color/48/brain.png" alt="" width="20" align="top">&nbsp;<b>AI / ML Engineering</b></td>
@@ -72,7 +72,7 @@
 <img src="assets/guy-stack.jpg" alt="Mainak with a cup of coffee" width="317" align="left">
 <table align="right">
   <tr>
-    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/layers.png" alt="" width="18" align="top">&nbsp;TECHNOLOGY STACK</th>
+    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/maintenance.png" alt="" width="18" align="top">&nbsp;TECHNOLOGY STACK</th>
   </tr>
   <tr>
     <td width="150" height="72"><img src="https://img.icons8.com/color/48/source-code.png" alt="" width="20" align="top">&nbsp;<b>Languages</b></td>
@@ -103,7 +103,7 @@
 <img src="assets/guy-studio.jpg" alt="Mainak welding in the workshop" width="317" align="right">
 <table align="left">
   <tr>
-    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/layers.png" alt="" width="18" align="top">&nbsp;PROJECT STUDIO</th>
+    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/rocket.png" alt="" width="18" align="top">&nbsp;PROJECT STUDIO</th>
   </tr>
   <tr>
     <td width="254" height="120" valign="middle"><img src="assets/cards/tax.jpg" alt="Tax AI preview" width="80" align="right"><img src="https://img.icons8.com/color/48/scales.png" alt="" width="16" align="top">&nbsp;<b>Tax AI</b><br><sub>AI-Powered<br>Tax Advisory<br>&amp; Compliance</sub></td>
@@ -126,7 +126,7 @@
 <img src="assets/guy-certs.jpg" alt="Mainak with a robot" width="317" align="left">
 <table align="right">
   <tr>
-    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/guarantee.png" alt="" width="18" align="top">&nbsp;ACHIEVEMENTS &amp; CERTIFICATIONS</th>
+    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/trophy.png" alt="" width="18" align="top">&nbsp;ACHIEVEMENTS &amp; CERTIFICATIONS</th>
   </tr>
   <tr>
     <td width="254" height="180" align="center"><img src="assets/cards/azure.jpg" alt="azure" height="26"><br><img src="assets/cards/fabric.jpg" alt="Azure Fabric badge" width="90" align="left"><br><b>Azure<br>Fabric</b><br><img src="https://img.shields.io/badge/%E2%9C%93-Certified-1f6feb?style=flat-square" alt="Certified"></td>
