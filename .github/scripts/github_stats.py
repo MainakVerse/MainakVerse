@@ -19,12 +19,23 @@ def count(kind, query):
     return get(f"search/{kind}?q={query}&per_page=1")["total_count"]
 
 
+def total_stars():
+    """Stargazers summed over every public repository the user owns."""
+    total, page = 0, 1
+    while True:
+        repos = get(f"users/{USER}/repos?type=owner&per_page=100&page={page}")
+        total += sum(repo["stargazers_count"] for repo in repos)
+        if len(repos) < 100:
+            return total
+        page += 1
+
+
 def main():
     stats = {
         "commits": count("commits", f"author:{USER}"),
         "repos": get(f"users/{USER}")["public_repos"],
         "prs": count("issues", f"author:{USER}+type:pr"),
-        "issues": count("issues", f"author:{USER}+type:issue"),
+        "stars": total_stars(),
     }
     text = README.read_text(encoding="utf-8")
     for name, value in stats.items():
