@@ -34,6 +34,9 @@
     <td align="center" width="106"><b>Stars</b></td>
     <td align="center" width="105"><img src="assets/octicons/star.svg" alt="Stars" title="Stars" width="20" align="top">&nbsp;<img src="https://img.shields.io/badge/1973-d29922?style=flat-square" alt="stars count" height="20" align="top"></td>
   </tr>
+  <tr>
+    <td align="center" colspan="8"><a href="https://github.com/MainakVerse"><img src="https://trophy.ryglcloud.net/?username=MainakVerse&theme=darkhub&column=8&row=1&title=Stars,Commits,Followers,Issues,PullRequest,Repositories,Reviews,Experience" alt="GitHub trophies" width="100%"></a></td>
+  </tr>
 </table>
 
 
