@@ -48,3 +48,7 @@
 <p align="left">
   <img src="assets/project-studio.png" alt="Project Studio. Tax AI: AI-powered tax advisory and compliance. Lawyer AI: AI legal research, drafting and case intelligence. Doctor AI: AI clinical assistant for diagnosis, reports and care. AI Agriculture: precision farming, crop intelligence and yield optimization. Quantum AI: quantum computing for optimization, simulation and discovery. AI Supply Chain: end-to-end supply chain intelligence and automation." width="100%">
 </p>
+
+<p align="left">
+  <img src="assets/certifications.png" alt="Achievements and Certifications: Microsoft Azure Fabric, Microsoft Azure AI-103, AWS MLA-C02, IBM Watson." width="100%">
+</p>
