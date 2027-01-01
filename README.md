@@ -19,3 +19,56 @@
     </td>
   </tr>
 </table>
+
+<div>
+  <h2>Technical Expertise &amp; Tech Stack</h2>
+  <p>A focused blend of AI, data and software engineering to build scalable, reliable and real-world solutions.</p>
+  <table>
+    <tr>
+      <th align="left" colspan="2">CORE EXPERTISE</th>
+    </tr>
+    <tr>
+      <td><img src="assets/icons/10_genai_brain.png" alt="" width="20" align="top">&nbsp;<b>AI / ML Engineering</b></td>
+      <td>LLMs, RAG, prompt engineering, model evaluation and deployment</td>
+    </tr>
+    <tr>
+      <td><img src="assets/icons/11_data_engineering_stack.png" alt="" width="20" align="top">&nbsp;<b>Data Engineering</b></td>
+      <td>ETL/ELT, data pipelines, data modeling, analytics and lakehouse</td>
+    </tr>
+    <tr>
+      <td><img src="assets/icons/12_full_stack_code.png" alt="" width="20" align="top">&nbsp;<b>Full-Stack Development</b></td>
+      <td>Building scalable, production-grade web applications and integrations</td>
+    </tr>
+    <tr>
+      <td><img src="assets/icons/13_system_design_cubes.png" alt="" width="20" align="top">&nbsp;<b>System Design</b></td>
+      <td>Scalable architectures, reliability, performance and cost optimization</td>
+    </tr>
+    <tr>
+      <td><img src="https://img.icons8.com/color/48/gears.png" alt="" width="20" align="top">&nbsp;<b>Product Engineering</b></td>
+      <td>From problem discovery to MVP, iteration and real-world deployment</td>
+    </tr>
+    <tr>
+      <th align="left" colspan="2">TECHNOLOGY STACK</th>
+    </tr>
+    <tr>
+      <td><b>Languages</b></td>
+      <td><img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" height="24"> <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" height="24"> <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" height="24"></td>
+    </tr>
+    <tr>
+      <td><b>Frameworks</b></td>
+      <td><img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB" alt="React" height="24"> <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" height="24"> <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" height="24"></td>
+    </tr>
+    <tr>
+      <td><b>Databases</b></td>
+      <td><img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" height="24"> <img src="https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" height="24"> <img src="https://img.shields.io/badge/Pinecone-0d1117?style=flat-square" alt="Pinecone" height="24"></td>
+    </tr>
+    <tr>
+      <td><b>Cloud &amp; DevOps</b></td>
+      <td><img src="https://img.shields.io/badge/Azure-0d1117?style=flat-square" alt="Azure" height="24"> <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" height="24"> <img src="https://img.shields.io/badge/GitHub%20Actions-0d1117?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" height="24"></td>
+    </tr>
+    <tr>
+      <td><b>AI / LLM Tools</b></td>
+      <td><img src="https://img.shields.io/badge/Gemini-0d1117?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini" height="24"> <img src="https://img.shields.io/badge/OpenAI-0d1117?style=flat-square" alt="OpenAI" height="24"> <img src="https://img.shields.io/badge/ElevenLabs-0d1117?style=flat-square&logo=elevenlabs&logoColor=white" alt="ElevenLabs" height="24"></td>
+    </tr>
+  </table>
+</div>
