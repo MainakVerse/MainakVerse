@@ -4,9 +4,7 @@
 
 <table>
   <tr>
-    <th align="left">
-      <h3>Profile Summary</h3>
-    </th>
+    <th align="left">PROFILE SUMMARY</th>
   </tr>
   <tr>
     <td>
