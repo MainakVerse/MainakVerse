@@ -37,18 +37,106 @@
 </table>
 
 
-<p align="left">
-  <img src="assets/core-expertise.png" alt="Core Expertise: AI / ML Engineering (LLMs, RAG, prompt engineering, model evaluation and deployment), Data Engineering (ETL/ELT, data pipelines, data modeling, analytics and lakehouse), Full-Stack Development (scalable, production-grade web applications and integrations), System Design (scalable architectures, reliability, performance and cost optimization), Product Engineering (from problem discovery to MVP, iteration and real-world deployment)" width="100%">
-</p>
+<div>
+<img src="assets/guy-expertise.jpg" alt="Mainak at his desk" width="317" align="right">
+<table align="left">
+  <tr>
+    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/layers.png" alt="" width="18" align="top">&nbsp;CORE EXPERTISE</th>
+  </tr>
+  <tr>
+    <td width="195" height="72"><img src="https://img.icons8.com/color/48/brain.png" alt="" width="20" align="top">&nbsp;<b>AI / ML Engineering</b></td>
+    <td width="313">LLMs, RAG, prompt engineering,<br>model evaluation and deployment</td>
+  </tr>
+  <tr>
+    <td width="195" height="72"><img src="https://img.icons8.com/color/48/layers.png" alt="" width="20" align="top">&nbsp;<b>Data Engineering</b></td>
+    <td width="313">ETL/ELT, data pipelines, data<br>modeling, analytics and lakehouse</td>
+  </tr>
+  <tr>
+    <td width="195" height="72"><img src="https://img.icons8.com/color/48/source-code.png" alt="" width="20" align="top">&nbsp;<b>Full-Stack Development</b></td>
+    <td width="313">Building scalable, production-grade<br>web applications and integrations</td>
+  </tr>
+  <tr>
+    <td width="195" height="72"><img src="https://img.icons8.com/color/48/flow-chart.png" alt="" width="20" align="top">&nbsp;<b>System Design</b></td>
+    <td width="313">Scalable architectures, reliability,<br>performance and cost optimization</td>
+  </tr>
+  <tr>
+    <td width="195" height="72"><img src="https://img.icons8.com/color/48/share.png" alt="" width="20" align="top">&nbsp;<b>Product Engineering</b></td>
+    <td width="313">From problem discovery to MVP,<br>iteration and real-world deployment</td>
+  </tr>
+</table>
+</div>
 
-<p align="left">
-  <img src="assets/tech-stack.png" alt="Technology Stack. Languages: Python, JavaScript, TypeScript, SQL, Go, C++. Frameworks: React, Next.js, Node.js, FastAPI, LangChain, Tailwind CSS. Databases: MongoDB, PostgreSQL, MySQL, Redis, Pinecone, SQLite. Cloud and DevOps: AWS, Docker, Vercel, Kubernetes, Terraform, GitHub Actions. AI / LLM Tools: Gemini, OpenAI, ElevenLabs, LangGraph, Hugging Face, Ollama." width="100%">
-</p>
+<br clear="both">
 
-<p align="left">
-  <img src="assets/project-studio.png" alt="Project Studio. Tax AI: AI-powered tax advisory and compliance. Lawyer AI: AI legal research, drafting and case intelligence. Doctor AI: AI clinical assistant for diagnosis, reports and care. AI Agriculture: precision farming, crop intelligence and yield optimization. Quantum AI: quantum computing for optimization, simulation and discovery. AI Supply Chain: end-to-end supply chain intelligence and automation." width="100%">
-</p>
+<div>
+<img src="assets/guy-stack.jpg" alt="Mainak with a cup of coffee" width="317" align="left">
+<table align="right">
+  <tr>
+    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/layers.png" alt="" width="18" align="top">&nbsp;TECHNOLOGY STACK</th>
+  </tr>
+  <tr>
+    <td width="150" height="72"><img src="https://img.icons8.com/color/48/source-code.png" alt="" width="20" align="top">&nbsp;<b>Languages</b></td>
+    <td width="358"><img src="assets/tech/python.svg" alt="Python" width="106" align="top"> <img src="assets/tech/javascript.svg" alt="JavaScript" width="106" align="top"> <img src="assets/tech/typescript.svg" alt="TypeScript" width="106" align="top"><br><img src="assets/tech/sql.svg" alt="SQL" width="106" align="top"> <img src="assets/tech/go.svg" alt="Go" width="106" align="top"> <img src="assets/tech/cpp.svg" alt="C++" width="106" align="top"></td>
+  </tr>
+  <tr>
+    <td width="150" height="72"><img src="https://img.icons8.com/color/48/layers.png" alt="" width="20" align="top">&nbsp;<b>Frameworks</b></td>
+    <td width="358"><img src="assets/tech/react.svg" alt="React" width="106" align="top"> <img src="assets/tech/nextjs.svg" alt="Next.js" width="106" align="top"> <img src="assets/tech/nodejs.svg" alt="Node.js" width="106" align="top"><br><img src="assets/tech/fastapi.svg" alt="FastAPI" width="106" align="top"> <img src="assets/tech/langchain.svg" alt="LangChain" width="106" align="top"> <img src="assets/tech/tailwind-css.svg" alt="Tailwind CSS" width="106" align="top"></td>
+  </tr>
+  <tr>
+    <td width="150" height="72"><img src="https://img.icons8.com/color/48/database.png" alt="" width="20" align="top">&nbsp;<b>Databases</b></td>
+    <td width="358"><img src="assets/tech/mongodb.svg" alt="MongoDB" width="106" align="top"> <img src="assets/tech/postgresql.svg" alt="PostgreSQL" width="106" align="top"> <img src="assets/tech/mysql.svg" alt="MySQL" width="106" align="top"><br><img src="assets/tech/redis.svg" alt="Redis" width="106" align="top"> <img src="assets/tech/pinecone.svg" alt="Pinecone" width="106" align="top"> <img src="assets/tech/sqlite.svg" alt="SQLite" width="106" align="top"></td>
+  </tr>
+  <tr>
+    <td width="150" height="72"><img src="https://img.icons8.com/color/48/cloud.png" alt="" width="20" align="top">&nbsp;<b>Cloud &amp; DevOps</b></td>
+    <td width="358"><img src="assets/tech/aws.svg" alt="AWS" width="106" align="top"> <img src="assets/tech/docker.svg" alt="Docker" width="106" align="top"> <img src="assets/tech/vercel.svg" alt="Vercel" width="106" align="top"><br><img src="assets/tech/kubernetes.svg" alt="Kubernetes" width="106" align="top"> <img src="assets/tech/terraform.svg" alt="Terraform" width="106" align="top"> <img src="assets/tech/github-actions.svg" alt="GitHub Actions" width="106" align="top"></td>
+  </tr>
+  <tr>
+    <td width="150" height="72"><img src="https://img.icons8.com/color/48/sparkling.png" alt="" width="20" align="top">&nbsp;<b>AI / LLM Tools</b></td>
+    <td width="358"><img src="assets/tech/gemini.svg" alt="Gemini" width="106" align="top"> <img src="assets/tech/openai.svg" alt="OpenAI" width="106" align="top"> <img src="assets/tech/elevenlabs.svg" alt="ElevenLabs" width="106" align="top"><br><img src="assets/tech/langgraph.svg" alt="LangGraph" width="106" align="top"> <img src="assets/tech/hugging-face.svg" alt="Hugging Face" width="106" align="top"> <img src="assets/tech/ollama.svg" alt="Ollama" width="106" align="top"></td>
+  </tr>
+</table>
+</div>
 
-<p align="left">
-  <img src="assets/certifications.png" alt="Achievements and Certifications: Microsoft Azure Fabric, Microsoft Azure AI-103, AWS MLA-C02, IBM Watson." width="100%">
-</p>
+<br clear="both">
+
+<div>
+<img src="assets/guy-studio.jpg" alt="Mainak welding in the workshop" width="317" align="right">
+<table align="left">
+  <tr>
+    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/layers.png" alt="" width="18" align="top">&nbsp;PROJECT STUDIO</th>
+  </tr>
+  <tr>
+    <td width="254" height="120" valign="middle"><img src="assets/cards/tax.jpg" alt="Tax AI preview" width="80" align="right"><img src="https://img.icons8.com/color/48/scales.png" alt="" width="16" align="top">&nbsp;<b>Tax AI</b><br><sub>AI-Powered<br>Tax Advisory<br>&amp; Compliance</sub></td>
+    <td width="254" height="120" valign="middle"><img src="assets/cards/lawyer.jpg" alt="Lawyer AI preview" width="80" align="right"><img src="https://img.icons8.com/color/48/law.png" alt="" width="16" align="top">&nbsp;<b>Lawyer AI</b><br><sub>AI Legal Research,<br>Drafting &amp;<br>Case Intelligence</sub></td>
+  </tr>
+  <tr>
+    <td width="254" height="120" valign="middle"><img src="assets/cards/doctor.jpg" alt="Doctor AI preview" width="80" align="right"><img src="https://img.icons8.com/color/48/stethoscope.png" alt="" width="16" align="top">&nbsp;<b>Doctor AI</b><br><sub>AI Clinical Assistant<br>for Diagnosis,<br>Reports &amp; Care</sub></td>
+    <td width="254" height="120" valign="middle"><img src="assets/cards/agri.jpg" alt="AI Agriculture preview" width="80" align="right"><img src="https://img.icons8.com/color/48/sprout.png" alt="" width="16" align="top">&nbsp;<b>AI Agriculture</b><br><sub>Precision Farming,<br>Crop Intelligence<br>&amp; Yield Optimization</sub></td>
+  </tr>
+  <tr>
+    <td width="254" height="120" valign="middle"><img src="assets/cards/quantum.jpg" alt="Quantum AI preview" width="80" align="right"><img src="https://img.icons8.com/color/48/physics.png" alt="" width="16" align="top">&nbsp;<b>Quantum AI</b><br><sub>Quantum Computing<br>for Optimization,<br>Simulation &amp; Discovery</sub></td>
+    <td width="254" height="120" valign="middle"><img src="assets/cards/supply.jpg" alt="AI Supply Chain preview" width="80" align="right"><img src="https://img.icons8.com/color/48/box.png" alt="" width="16" align="top">&nbsp;<b>Supply Chain AI</b><br><sub>End-to-End Supply<br>Chain Intelligence<br>&amp; Automation</sub></td>
+  </tr>
+</table>
+</div>
+
+<br clear="both">
+
+<div>
+<img src="assets/guy-certs.jpg" alt="Mainak with a robot" width="317" align="left">
+<table align="right">
+  <tr>
+    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/guarantee.png" alt="" width="18" align="top">&nbsp;ACHIEVEMENTS &amp; CERTIFICATIONS</th>
+  </tr>
+  <tr>
+    <td width="254" height="180" align="center"><img src="assets/cards/azure.jpg" alt="azure" height="26"><br><img src="assets/cards/fabric.jpg" alt="Azure Fabric badge" width="90" align="left"><br><b>Azure<br>Fabric</b><br><img src="https://img.shields.io/badge/%E2%9C%93-Certified-1f6feb?style=flat-square" alt="Certified"></td>
+    <td width="254" height="180" align="center"><img src="assets/cards/azure.jpg" alt="azure" height="26"><br><img src="assets/cards/ai103.jpg" alt="Azure AI &ndash; 103 badge" width="90" align="left"><br><b>Azure<br>AI &ndash; 103</b><br><img src="https://img.shields.io/badge/%E2%9C%93-Certified-1f6feb?style=flat-square" alt="Certified"></td>
+  </tr>
+  <tr>
+    <td width="254" height="180" align="center"><img src="assets/cards/aws.jpg" alt="aws" height="32"><br><img src="assets/cards/mla.jpg" alt="AWS MLA-C02 badge" width="90" align="left"><br><b>AWS<br>MLA-C02</b><br><img src="https://img.shields.io/badge/%E2%9C%93-Certified-1f6feb?style=flat-square" alt="Certified"></td>
+    <td width="254" height="180" align="center"><img src="assets/cards/ibm.jpg" alt="ibm" height="28"><br><img src="assets/cards/watson.jpg" alt="IBM Watson badge" width="90" align="left"><br><b>IBM<br>Watson</b><br><img src="https://img.shields.io/badge/%E2%9C%93-Certified-1f6feb?style=flat-square" alt="Certified"></td>
+  </tr>
+</table>
+</div>
+
+<br clear="both">
