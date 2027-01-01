@@ -142,8 +142,8 @@
 <br clear="both">
 
 <div>
-<img src="assets/guy-hobbies.jpg" alt="Mainak relaxing with a cat and a puppy" width="317" align="left">
-<table align="right">
+<img src="assets/guy-hobbies.jpg" alt="Mainak relaxing with a cat and a puppy" width="317" align="right">
+<table align="left">
   <tr>
     <th align="left" colspan="3" height="34"><img src="https://img.icons8.com/color/48/hand-planting.png" alt="" width="18" align="top">&nbsp;HOBBIES &amp; CAUSES</th>
   </tr>
@@ -178,8 +178,8 @@
 <br clear="both">
 
 <div>
-<img src="assets/guy-explore.jpg" alt="Mainak hiking in the mountains at sunrise" width="317" align="right">
-<table align="left">
+<img src="assets/guy-explore.jpg" alt="Mainak hiking in the mountains at sunrise" width="317" align="left">
+<table align="right">
   <tr>
     <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/idea.png" alt="" width="18" align="top">&nbsp;GOALS BY 2030</th>
   </tr>
