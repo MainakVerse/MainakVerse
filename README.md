@@ -36,14 +36,17 @@
   <table>
     <tr>
       <td><img alt ="Mainak Chaudhuri" align="center" width="500" src="https://github-readme-streak-stats-eight.vercel.app/?user=MainakVerse&theme=highcontrast&currStreakNum=00ffff&fire=00ffff&card_height=205&currStreakLabel=00ffff&ring=00ffff&border=000000" /></td>
+      
+    </tr>
+  </table>
+
+  <h3>STATS 📊</h3>
+  <table>
+    <tr>
       <td><img alt="Mainak Chaudhuri" width="905" src="https://github-readme-activity-graph.vercel.app/graph?username=MainakVerse&theme=high-contrast&hide_border=true&area_color=00ffff&area=true&point=00ffff&line=00ffff&" /></td>
     </tr>
   </table>
 
-
-<h3>MOST USED TECHS ⚙️</h3>
-    <img alt="Mainak Chaudhuri" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MainakVerse&layout=compact&text_color=FFFFFF&bg_color=000000&card_width=905&hide_border=true&title_color=00ffff" />
-    <br/>
 
 <h3>CERTIFICATIONS 📄</h3>
 
