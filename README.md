@@ -36,8 +36,7 @@
   <table>
     <tr>
       <td><img alt ="Mainak Chaudhuri" align="center" width="500" src="https://github-readme-streak-stats-eight.vercel.app/?user=MainakVerse&theme=highcontrast&currStreakNum=00ffff&fire=00ffff&card_height=205&currStreakLabel=00ffff&ring=00ffff&border=000000" /></td>
-      
-    </tr>
+
   </table>
 
   <h3>STATS 📊</h3>
