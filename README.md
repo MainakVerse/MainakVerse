@@ -26,7 +26,7 @@
 <div>
   <table align="left">
     <tr>
-      <th align="left" colspan="2">CORE EXPERTISE<br><img src="assets/spacer.png" alt="" width="376" height="1"></th>
+      <th align="left" colspan="2">CORE EXPERTISE<br><img src="assets/spacer.png" alt="" width="457" height="1"></th>
     </tr>
     <tr>
       <td><img src="assets/icons/10_genai_brain.png" alt="" width="20" align="top">&nbsp;<b>AI / ML<br>Engineering</b></td>
@@ -56,7 +56,7 @@
 <div>
   <table align="left">
     <tr>
-      <th align="left" colspan="2">TECHNOLOGY STACK<br><img src="assets/spacer.png" alt="" width="376" height="1"></th>
+      <th align="left" colspan="2">TECHNOLOGY STACK<br><img src="assets/spacer.png" alt="" width="295" height="1"></th>
     </tr>
     <tr>
       <td><b>Languages</b></td>
