@@ -61,6 +61,15 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <th align="left"><img src="https://img.icons8.com/color/48/snake.png" alt="" width="18" align="top">&nbsp;CONTRI-SNAKE WELCOMES YOU</th>
+  </tr>
+  <tr>
+    <td align="center" width="850"><img src="assets/shesh-naag.svg" alt="Snake eating the GitHub contribution graph" width="100%"></td>
+  </tr>
+</table>
+
 <br>
 
 <hr>
@@ -253,12 +262,3 @@
 </div>
 
 <br clear="both">
-
-<table>
-  <tr>
-    <th align="left"><img src="https://img.icons8.com/color/48/snake.png" alt="" width="18" align="top">&nbsp;SHESH NAAG</th>
-  </tr>
-  <tr>
-    <td align="center" width="850"><img src="assets/shesh-naag.svg" alt="Snake eating the GitHub contribution graph" width="100%"></td>
-  </tr>
-</table>
