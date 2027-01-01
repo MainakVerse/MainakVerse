@@ -44,3 +44,7 @@
 <p align="left">
   <img src="assets/tech-stack.png" alt="Technology Stack. Languages: Python, JavaScript, TypeScript, SQL, Go, C++. Frameworks: React, Next.js, Node.js, FastAPI, LangChain, Tailwind CSS. Databases: MongoDB, PostgreSQL, MySQL, Redis, Pinecone, SQLite. Cloud and DevOps: AWS, Docker, Vercel, Kubernetes, Terraform, GitHub Actions. AI / LLM Tools: Gemini, OpenAI, ElevenLabs, LangGraph, Hugging Face, Ollama." width="100%">
 </p>
+
+<p align="left">
+  <img src="assets/project-studio.png" alt="Project Studio. Tax AI: AI-powered tax advisory and compliance. Lawyer AI: AI legal research, drafting and case intelligence. Doctor AI: AI clinical assistant for diagnosis, reports and care. AI Agriculture: precision farming, crop intelligence and yield optimization. Quantum AI: quantum computing for optimization, simulation and discovery. AI Supply Chain: end-to-end supply chain intelligence and automation." width="100%">
+</p>
