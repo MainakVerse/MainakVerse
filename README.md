@@ -25,15 +25,13 @@
     <th align="left" colspan="4">GITHUB STATS</th>
   </tr>
   <tr>
-    <td align="center" width="196"><img src="assets/stats/commits.svg" alt="GitHub commits" title="GitHub commits" width="150"></td>
-    <td align="center" width="196"><img src="assets/stats/repos.svg" alt="Public repositories" title="Public repositories" width="150"></td>
-    <td align="center" width="196"><img src="assets/stats/prs.svg" alt="Pull requests" title="Pull requests" width="150"></td>
-    <td align="center" width="196"><img src="assets/stats/issues.svg" alt="Issues" title="Issues" width="150"></td>
+    <td align="center" width="196"><img src="assets/octicons/git-commit.svg" alt="GitHub commits" title="GitHub commits" width="20" align="top">&nbsp;<!--commits-->2367<!--/commits--></td>
+    <td align="center" width="196"><img src="assets/octicons/repo.svg" alt="Public repositories" title="Public repositories" width="20" align="top">&nbsp;<!--repos-->171<!--/repos--></td>
+    <td align="center" width="196"><img src="assets/octicons/git-pull-request.svg" alt="Pull requests" title="Pull requests" width="20" align="top">&nbsp;<!--prs-->117<!--/prs--></td>
+    <td align="center" width="197"><img src="assets/octicons/issue-opened.svg" alt="Issues" title="Issues" width="20" align="top">&nbsp;<!--issues-->64<!--/issues--></td>
   </tr>
 </table>
 
-<h2>Technical Expertise &amp; Tech Stack</h2>
-<p></p>
 
 <div>
   <table align="left">

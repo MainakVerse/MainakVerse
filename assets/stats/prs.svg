@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="150" height="48" viewBox="0 0 150 48">
-  <defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%">
-    <feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#ff8a3d"/>
-  </filter></defs>
-  <g filter="url(#g)">
-    <g transform="translate(18 12)" fill="none" stroke="#ff8a3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><circle cx="18" cy="19" r="3"/><path d="M6 8v8M18 16V9a4 4 0 0 0-4-4h-2M15 2l-3 3 3 3"/></g>
-    <text x="54" y="33" fill="#ff8a3d" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700">117</text>
-  </g>
-</svg>

@@ -27,7 +27,7 @@ jobs:
           GH_USER: ${{ github.repository_owner }}
       - name: Commit if counts changed
         run: |
-          git add assets/stats
+          git add README.md
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
