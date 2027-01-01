@@ -140,3 +140,54 @@
 </div>
 
 <br clear="both">
+
+<div>
+<img src="assets/guy-explore.jpg" alt="Mainak hiking in the mountains at sunrise" width="317" align="right">
+<table align="left">
+  <tr>
+    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/idea.png" alt="" width="18" align="top">&nbsp;THOUGHTS &amp; EXPLORATIONS</th>
+  </tr>
+  <tr>
+    <td align="center" width="60" height="36"><b>#</b></td>
+    <td width="448"><b>Exploration / Focus Area</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="60" height="36">01</td>
+    <td width="448"><img src="https://img.icons8.com/color/48/physics.png" alt="" width="20" align="top">&nbsp;&nbsp;<b>Quantum Computing Commercialization</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="60" height="36">02</td>
+    <td width="448"><img src="https://img.icons8.com/color/48/processor.png" alt="" width="20" align="top">&nbsp;&nbsp;<b>AI Operating System</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="60" height="36">03</td>
+    <td width="448"><img src="https://img.icons8.com/color/48/walking-stick.png" alt="" width="20" align="top">&nbsp;&nbsp;<b>Coding For The Blind</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="60" height="36">04</td>
+    <td width="448"><img src="https://img.icons8.com/color/48/robot.png" alt="" width="20" align="top">&nbsp;&nbsp;<b>Multi-Agent Enterprise Automation</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="60" height="36">05</td>
+    <td width="448"><img src="https://img.icons8.com/color/48/india.png" alt="" width="20" align="top">&nbsp;&nbsp;<b>Sovereign &amp; Responsible AI for India</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="60" height="36">06</td>
+    <td width="448"><img src="https://img.icons8.com/color/48/sprout.png" alt="" width="20" align="top">&nbsp;&nbsp;<b>AI for Climate &amp; Sustainability</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="60" height="36">07</td>
+    <td width="448"><img src="https://img.icons8.com/color/48/dna-helix.png" alt="" width="20" align="top">&nbsp;&nbsp;<b>Healthcare AI &amp; Digital Health Systems</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="60" height="36">08</td>
+    <td width="448"><img src="https://img.icons8.com/color/48/satellite.png" alt="" width="20" align="top">&nbsp;&nbsp;<b>Space Tech &amp; AI for Earth Observation</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="60" height="36">09</td>
+    <td width="448"><img src="https://img.icons8.com/color/48/mountain.png" alt="" width="20" align="top">&nbsp;&nbsp;<b>Mission Google &ndash; L4 (Dec 2028)</b></td>
+  </tr>
+</table>
+</div>
+
+<br clear="both">
