@@ -61,7 +61,13 @@
   </table>
 </div>
 
-<img src="assets/gear.gif" alt="Animated gears" align="right" width="340">
+<div>
+  <table align="right">
+    <tr>
+      <td align="center" width="367"><img src="assets/gear.gif" alt="Animated gears" width="340" align="top"></td>
+    </tr>
+  </table>
+</div>
 
 <br clear="both">
 
