@@ -54,6 +54,14 @@
 </table>
 
 
+<table>
+  <tr>
+    <td align="center" width="850" height="80">
+      <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=22&pause=1000&color=33F732&repeat=false&width=435&lines=Profile+Vision" alt="Typing SVG" /></a>
+    </td>
+  </tr>
+</table>
+
 <div>
 <img src="assets/guy-expertise.jpg" alt="Mainak at his desk" width="317" align="right">
 <table align="left">
