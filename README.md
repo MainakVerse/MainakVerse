@@ -61,10 +61,20 @@
   </table>
 </div>
 
-<img src="assets/spacer.png" alt="" align="left" width="1" height="1">
+<img src="assets/gear.gif" alt="Animated gears" align="right" width="340">
+
+<br clear="both">
 
 <div>
   <table align="left">
+    <tr>
+      <td align="center" width="458"><img src="assets/laptop.gif" alt="Animated laptop typing code" width="430"></td>
+    </tr>
+  </table>
+</div>
+
+<div>
+  <table align="right">
     <tr>
       <th align="left" colspan="2">TECHNOLOGY STACK</th>
     </tr>
