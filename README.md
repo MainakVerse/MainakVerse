@@ -145,7 +145,7 @@
 <img src="assets/guy-explore.jpg" alt="Mainak hiking in the mountains at sunrise" width="317" align="right">
 <table align="left">
   <tr>
-    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/idea.png" alt="" width="18" align="top">&nbsp;THOUGHTS &amp; EXPLORATIONS</th>
+    <th align="left" colspan="2" height="34"><img src="https://img.icons8.com/color/48/idea.png" alt="" width="18" align="top">&nbsp;&amp; </th>
   </tr>
   <tr>
     <td align="center" width="60" height="36"><b>#</b></td>
