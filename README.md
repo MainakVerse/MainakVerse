@@ -39,6 +39,17 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MainakVerse&theme=2077" alt="GitHub profile details" height="150"></td>
+    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MainakVerse&theme=2077" alt="Repositories per language" height="150"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github-readme-streak-stats.herokuapp.com?user=MainakVerse&theme=radical" alt="GitHub contribution streak" height="150"></td>
+    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MainakVerse&theme=2077" alt="GitHub stats summary" height="150"></td>
+  </tr>
+</table>
+
 
 <div>
 <img src="assets/guy-expertise.jpg" alt="Mainak at his desk" width="317" align="right">
