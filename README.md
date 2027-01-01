@@ -37,43 +37,9 @@
 </table>
 
 
-<div>
-  <table align="left">
-    <tr>
-      <th align="left" colspan="2">CORE EXPERTISE</th>
-    </tr>
-    <tr>
-      <td align="left" width="215"><img src="assets/icons/10_genai_brain.png" alt="" width="20" align="top">&nbsp;<b>AI / ML Engineering</b></td>
-      <td width="302">LLMs, RAG, prompt engineering,<br>model evaluation and deployment</td>
-    </tr>
-    <tr>
-      <td align="left" width="215"><img src="assets/icons/11_data_engineering_stack.png" alt="" width="20" align="top">&nbsp;<b>Data Engineering</b></td>
-      <td width="302">ETL/ELT, data pipelines, data modeling,<br>analytics and lakehouse</td>
-    </tr>
-    <tr>
-      <td align="left" width="215"><img src="assets/icons/12_full_stack_code.png" alt="" width="20" align="top">&nbsp;<b>Full-Stack Development</b></td>
-      <td width="302">Building scalable, production-grade<br>web applications and integrations</td>
-    </tr>
-    <tr>
-      <td align="left" width="215"><img src="assets/icons/13_system_design_cubes.png" alt="" width="20" align="top">&nbsp;<b>System Design</b></td>
-      <td width="302">Scalable architectures, reliability,<br>performance and cost optimization</td>
-    </tr>
-    <tr>
-      <td align="left" width="215"><img src="https://img.icons8.com/color/48/gears.png" alt="" width="20" align="top">&nbsp;<b>Product Engineering</b></td>
-      <td width="302">From problem discovery to MVP, iteration<br>and real-world deployment</td>
-    </tr>
-  </table>
-</div>
-
-<div>
-  <table align="right">
-    <tr>
-      <td align="center" width="308"><img src="assets/gear.gif" alt="Animated gears" width="280" align="top"></td>
-    </tr>
-  </table>
-</div>
-
-<br clear="both">
+<p align="left">
+  <img src="assets/core-expertise.png" alt="Core Expertise: AI / ML Engineering (LLMs, RAG, prompt engineering, model evaluation and deployment), Data Engineering (ETL/ELT, data pipelines, data modeling, analytics and lakehouse), Full-Stack Development (scalable, production-grade web applications and integrations), System Design (scalable architectures, reliability, performance and cost optimization), Product Engineering (from problem discovery to MVP, iteration and real-world deployment)" width="100%">
+</p>
 
 <div>
   <table align="left">
