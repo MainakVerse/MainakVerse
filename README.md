@@ -20,6 +20,18 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <th align="left" colspan="4">GITHUB STATS</th>
+  </tr>
+  <tr>
+    <td align="center" width="196"><img src="assets/stats/commits.svg" alt="GitHub commits" title="GitHub commits" width="150"></td>
+    <td align="center" width="196"><img src="assets/stats/repos.svg" alt="Public repositories" title="Public repositories" width="150"></td>
+    <td align="center" width="196"><img src="assets/stats/prs.svg" alt="Pull requests" title="Pull requests" width="150"></td>
+    <td align="center" width="196"><img src="assets/stats/issues.svg" alt="Issues" title="Issues" width="150"></td>
+  </tr>
+</table>
+
 <h2>Technical Expertise &amp; Tech Stack</h2>
 <p></p>
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="48" viewBox="0 0 150 48">
+  <defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%">
+    <feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#39ff88"/>
+  </filter></defs>
+  <g filter="url(#g)">
+    <g transform="translate(18 12)" fill="none" stroke="#39ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="2"/></g>
+    <text x="54" y="33" fill="#39ff88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700">64</text>
+  </g>
+</svg>
