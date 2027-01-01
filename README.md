@@ -51,8 +51,10 @@
   </table>
 </div>
 
+<img src="assets/spacer.png" alt="" align="left" width="1" height="1">
+
 <div>
-  <table align="right">
+  <table align="left">
     <tr>
       <th align="left" colspan="2">TECHNOLOGY STACK</th>
     </tr>
