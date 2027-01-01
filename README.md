@@ -142,6 +142,42 @@
 <br clear="both">
 
 <div>
+<img src="assets/guy-hobbies.jpg" alt="Mainak relaxing with a cat and a puppy" width="317" align="left">
+<table align="right">
+  <tr>
+    <th align="left" colspan="3" height="34"><img src="https://img.icons8.com/color/48/hand-planting.png" alt="" width="18" align="top">&nbsp;HOBBIES &amp; CAUSES</th>
+  </tr>
+  <tr>
+    <td align="center" width="44" height="72">01</td>
+    <td width="170"><img src="https://img.icons8.com/color/48/quill-with-ink.png" alt="" width="20" align="top">&nbsp;&nbsp;<b>Creative Writing</b></td>
+    <td width="293">Stories, ideas and reflections<br>on life, technology and society</td>
+  </tr>
+  <tr>
+    <td align="center" width="44" height="72">02</td>
+    <td width="170"><img src="https://img.icons8.com/color/48/paint-palette.png" alt="" width="20" align="top">&nbsp;&nbsp;<b>Art</b></td>
+    <td width="293">Sketching and painting to<br>explore creativity and perspective</td>
+  </tr>
+  <tr>
+    <td align="center" width="44" height="72">03</td>
+    <td width="170"><img src="https://img.icons8.com/color/48/headphones.png" alt="" width="20" align="top">&nbsp;&nbsp;<b>Music</b></td>
+    <td width="293">A constant companion for focus,<br>relaxation and inspiration</td>
+  </tr>
+  <tr>
+    <td align="center" width="44" height="72">04</td>
+    <td width="170"><img src="https://img.icons8.com/color/48/controller.png" alt="" width="20" align="top">&nbsp;&nbsp;<b>Gaming</b></td>
+    <td width="293">Strategy, open-world and<br>story-driven experiences</td>
+  </tr>
+  <tr>
+    <td align="center" width="44" height="72">05</td>
+    <td width="170"><img src="https://img.icons8.com/color/48/cat-footprint.png" alt="" width="20" align="top">&nbsp;&nbsp;<b>Animal Welfare</b></td>
+    <td width="293">Supporting the care, protection<br>and well-being of animals</td>
+  </tr>
+</table>
+</div>
+
+<br clear="both">
+
+<div>
 <img src="assets/guy-explore.jpg" alt="Mainak hiking in the mountains at sunrise" width="317" align="right">
 <table align="left">
   <tr>
