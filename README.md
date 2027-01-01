@@ -49,7 +49,7 @@
   </tr>
   <tr>
     <td align="center"><img src="https://github-readme-streak-stats.herokuapp.com?user=MainakVerse&theme=radical&hide_border=true" alt="GitHub contribution streak" height="150"></td>
-    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MainakVerse&theme=2077" alt="GitHub stats summary" height="150"></td>
+    <td align="center"><img src="https://github-stats-extended.vercel.app/api?username=MainakVerse&show_icons=true&hide_border=true&theme=radical" alt="GitHub stats and grade" height="150"></td>
   </tr>
 </table>
 
