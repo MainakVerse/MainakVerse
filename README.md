@@ -34,7 +34,7 @@
   </tr>
   <tr>
     <td align="center" width="106"><b>Commits</b></td>
-    <td align="center" width="106"><img src="assets/octicons/git-commit.svg" alt="GitHub commits" title="GitHub commits" width="20" align="top">&nbsp;<img src="https://img.shields.io/badge/2377-1f6feb?style=flat-square" alt="commits count" height="20" align="top"></td>
+    <td align="center" width="106"><img src="assets/octicons/git-commit.svg" alt="GitHub commits" title="GitHub commits" width="20" align="top">&nbsp;<img src="https://img.shields.io/badge/2403-1f6feb?style=flat-square" alt="commits count" height="20" align="top"></td>
     <td align="center" width="106"><b>Repos</b></td>
     <td align="center" width="105"><img src="assets/octicons/repo.svg" alt="Public repositories" title="Public repositories" width="20" align="top">&nbsp;<img src="https://img.shields.io/badge/171-8957e5?style=flat-square" alt="repos count" height="20" align="top"></td>
     <td align="center" width="106"><b>PRs</b></td>
