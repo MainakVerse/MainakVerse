@@ -34,13 +34,13 @@
   </tr>
   <tr>
     <td align="center" width="106"><b>Commits</b></td>
-    <td align="center" width="106"><img src="assets/octicons/git-commit.svg" alt="GitHub commits" title="GitHub commits" width="20" align="top">&nbsp;<img src="https://img.shields.io/badge/2403-1f6feb?style=flat-square" alt="commits count" height="20" align="top"></td>
+    <td align="center" width="106"><img src="assets/octicons/git-commit.svg" alt="GitHub commits" title="GitHub commits" width="20" align="top">&nbsp;<img src="https://img.shields.io/badge/2409-1f6feb?style=flat-square" alt="commits count" height="20" align="top"></td>
     <td align="center" width="106"><b>Repos</b></td>
     <td align="center" width="105"><img src="assets/octicons/repo.svg" alt="Public repositories" title="Public repositories" width="20" align="top">&nbsp;<img src="https://img.shields.io/badge/171-8957e5?style=flat-square" alt="repos count" height="20" align="top"></td>
     <td align="center" width="106"><b>PRs</b></td>
     <td align="center" width="105"><img src="assets/octicons/git-pull-request.svg" alt="Pull requests" title="Pull requests" width="20" align="top">&nbsp;<img src="https://img.shields.io/badge/117-238636?style=flat-square" alt="prs count" height="20" align="top"></td>
     <td align="center" width="106"><b>Stars</b></td>
-    <td align="center" width="105"><img src="assets/octicons/star.svg" alt="Stars" title="Stars" width="20" align="top">&nbsp;<img src="https://img.shields.io/badge/1973-d29922?style=flat-square" alt="stars count" height="20" align="top"></td>
+    <td align="center" width="105"><img src="assets/octicons/star.svg" alt="Stars" title="Stars" width="20" align="top">&nbsp;<img src="https://img.shields.io/badge/1975-d29922?style=flat-square" alt="stars count" height="20" align="top"></td>
   </tr>
   <tr>
     <td align="center" colspan="8"><a href="https://github.com/MainakVerse"><img src="https://trophy.ryglcloud.net/?username=MainakVerse&theme=darkhub&column=6&row=1&margin-w=15&title=Stars,Commits,Followers,Issues,PullRequest,Repositories" alt="GitHub trophies" width="100%"></a></td>
